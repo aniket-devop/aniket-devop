@@ -279,10 +279,6 @@ A two-repo GitOps setup. One repo owns the FastAPI app and its pipeline; the oth
 
 ---
 
-<details>
-<summary><b>📂 More projects: Azure network foundation, AWS landing network, Airflow observability</b></summary>
-<br/>
-
 ### 🛡️ 4 · Azure Terraform Network Foundation
 **Hub-and-spoke, deny-by-default, no public IPs on compute.**
 
@@ -350,8 +346,6 @@ Client project. I re-architected Airflow's Celery/Redis setup into a single-node
 </td>
 </tr>
 </table>
-
-</details>
 
 <br/>
 
