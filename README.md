@@ -106,7 +106,12 @@ flowchart LR
 </tr>
 <tr>
 <td><b>DevSecOps</b></td>
-<td colspan="6"><code>Trivy</code> &nbsp; <code>tfsec</code> &nbsp; <code>TFLint</code> &nbsp; <code>Checkov</code> &nbsp; <code>SonarQube</code> &nbsp; <code>Infracost</code></td>
+<td align="center"><img src="https://raw.githubusercontent.com/aquasecurity/trivy/main/docs/imgs/logo.png" height="40" alt="Trivy"/><br/><sub>Trivy</sub></td>
+<td align="center"><img src="https://raw.githubusercontent.com/aquasecurity/tfsec/master/docs/imgs/homelogo.png" height="40" alt="tfsec"/><br/><sub>tfsec</sub></td>
+<td align="center"><img src="https://github.com/terraform-linters.png?size=80" width="40" height="40" alt="TFLint"/><br/><sub>TFLint</sub></td>
+<td align="center"><img src="https://raw.githubusercontent.com/bridgecrewio/checkov/main/docs/web/images/checkov_blue_logo.png" width="80" alt="Checkov"/><br/><sub>Checkov</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/sonarqubeserver" width="40" height="40" alt="SonarQube"/><br/><sub>SonarQube</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/infracost" width="40" height="40" alt="Infracost"/><br/><sub>Infracost</sub></td>
 </tr>
 </table>
 
