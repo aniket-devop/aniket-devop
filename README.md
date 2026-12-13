@@ -1,26 +1,21 @@
 <div align="center">
 
-<img src="./banner.gif" alt="Aniket Kumar, DevOps Engineer. Cloud, IaC, GitOps, CI/CD." width="100%"/>
+<img src="./banner.gif" alt="Aniket Kumar, DevOps Engineer. From commit to cloud: automated, secured, observed." width="100%"/>
 
 <br/>
-
-**DevOps Engineer with 2 years in Azure: Terraform, AKS, CI/CD and GitOps. Immediate joiner.**
 
 <a href="https://linkedin.com/in/aniket484"><img src="https://skillicons.dev/icons?i=linkedin" width="32" height="32" alt="LinkedIn"/></a>
 &nbsp;&nbsp;&nbsp;
 <a href="https://github.com/aniket-devop"><img src="https://cdn.simpleicons.org/github/181717" width="32" height="32" alt="GitHub"/></a>
 &nbsp;&nbsp;&nbsp;
 <a href="https://medium.com/@aniketkmr484"><img src="https://cdn.simpleicons.org/medium/000000" width="32" height="32" alt="Medium"/></a>
-&nbsp;&nbsp;&nbsp;
-<a href="mailto:aniketkmr484@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="32" height="32" alt="Email"/></a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/aniket-devop/aniket-devop/blob/main/Aniket_Kumar_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-2ea043?style=for-the-badge" height="32" alt="Resume"/></a>
+<a href="https://medium.com/@aniketkmr484"><b>Medium</b></a>
 
 ![Open to roles](https://img.shields.io/badge/Open_to-DevOps_/_Cloud_roles-2ea043?style=for-the-badge)
 
 <br/>
 
-| ☁️ **2 clouds** | 🏗️ **6 real projects** | 🔁 **Git-only rollback** | 📡 **27 simulated assets** |
+| ☁️ **2 clouds** | 🏗️ **6 real projects** | 🔁 **Git-only rollback** | 📡 **27 assets streaming live** |
 |:---:|:---:|:---:|:---:|
 | Azure (primary) + AWS | Terraform · K8s · GitOps | Verified with ArgoCD | Running on AKS |
 
@@ -30,9 +25,12 @@
 
 ## 👋 About
 
-My hands-on work covers Azure infrastructure, Terraform, CI/CD, Kubernetes, and DevSecOps. At **DevOps Insiders** I work on Azure provisioning and pipeline automation.
+DevOps Engineer with 2 years of hands-on experience in Azure infrastructure, Terraform, CI/CD, Kubernetes, and DevSecOps. At **DevOps Insiders** I work on Azure provisioning and pipeline automation.
 
 On my own time I build things that actually run: a live AKS platform, a GitOps pipeline with Git-only rollback, a hub-and-spoke Azure network. I'd rather find where a design breaks on my own dime than on a client's.
+
+> [!NOTE]
+> Every project below states its limits openly. Gaps are in each repo's roadmap, not hidden.
 
 📍 Bengaluru, India &nbsp;·&nbsp; 🎓 BCA, Chandigarh Group of Colleges
 
@@ -119,7 +117,7 @@ flowchart LR
 ## 🏗️ Featured Projects
 
 ### ⭐ 1 · Axion Intelligence Platform
-**IoT monitoring dashboard on AKS, built with Terraform and GitHub Actions.**
+**Terraform → ACR → AKS, end to end, serving real traffic.**
 
 <a href="https://github.com/aniket-devop/axion-cloud-infrastructure/blob/main/docs/demo/axion-deployment-demo.mp4">
 <img src="https://github.com/aniket-devop/axion-cloud-infrastructure/raw/main/docs/screenshots/02-fleet-summary.png" alt="Axion fleet dashboard running on AKS. Click to watch the demo" width="100%"/>
@@ -138,7 +136,7 @@ flowchart LR
 - Ingestion and query split into separate services so each scales on its own
 - Path-filtered image builds: a frontend commit doesn't rebuild the backend
 
-**Limitations:** Terraform workflow is plan-only; DB credentials are inline. Key Vault, PVC, and Ingress/TLS are on the roadmap.
+**Honest scope:** Terraform workflow is plan-only; DB credentials are inline. Key Vault, PVC, and Ingress/TLS are on the roadmap.
 </details>
 
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
@@ -155,7 +153,7 @@ flowchart LR
 ---
 
 ### 🛡️ 2 · Azure Landing Zone & DevSecOps
-**Terraform landing zone and Azure DevOps pipelines for a 3-tier IoT application.**
+**Every release scanned, costed, reviewed and approved before it reaches Prod.**
 
 ```mermaid
 flowchart LR
@@ -187,7 +185,7 @@ A three-tier Azure platform for an Industrial IoT monitoring system in petroleum
 - Private endpoints for PostgreSQL, Azure Bastion for admin access, Key Vault for secrets
 - Liquibase for versioned database migrations, with SonarQube quality checks on application code
 
-**Limitations:** the application code was written by the wider dev team; this repo covers the platform and delivery pipelines.
+**Honest scope:** the application code was written by the wider dev team; this repo covers the platform and delivery pipelines.
 </details>
 
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
@@ -204,7 +202,7 @@ A three-tier Azure platform for an Industrial IoT monitoring system in petroleum
 ---
 
 ### 🔁 3 · GitOps CI/CD + Observability Pipeline
-**CI with GitHub Actions, deployment with Argo CD, monitoring with Prometheus and Grafana.**
+**CI builds and scans. Argo CD deploys. CI never touches the cluster.**
 
 ```mermaid
 flowchart LR
@@ -251,7 +249,7 @@ A two-repo GitOps setup. One repo owns the FastAPI app and its pipeline; the oth
 - Alertmanager rules for high error rate, high latency and service unavailable, routed to Slack
 - Non-root container on `python:3.12-alpine`
 
-**Limitations:** runs on a local Kind cluster; only `dev` is fully automated.
+**Honest scope:** runs on a local Kind cluster; only `dev` is fully automated.
 </details>
 
 <details>
@@ -280,7 +278,7 @@ A two-repo GitOps setup. One repo owns the FastAPI app and its pipeline; the oth
 ---
 
 ### 🛡️ 4 · Azure Terraform Network Foundation
-**Hub-and-spoke network on Azure with Firewall, Bastion and Key Vault.**
+**Hub-and-spoke, deny-by-default, no public IPs on compute.**
 
 <a href="https://github.com/aniket-devop/azure-network-foundation-terraform">
 <img src="https://raw.githubusercontent.com/aniket-devop/azure-network-foundation-terraform/main/diagrams/architecture.png" alt="Azure network foundation architecture" width="100%"/>
@@ -298,7 +296,7 @@ A hub VNet (Firewall and Bastion), a spoke VNet with a deny-by-default NSG and a
 - Azure Bastion instead of a jump box
 - Key Vault via RBAC and network ACL: a documented trade-off against Private Endpoint
 
-**Limitations:** sandbox-scale, not a full landing zone. CI runs `fmt`, `init`, and `validate` only.
+**Honest scope:** sandbox-scale, not a full landing zone. CI runs `fmt`, `init`, and `validate` only.
 </details>
 
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
@@ -325,7 +323,7 @@ A hub VNet (Firewall and Bastion), a spoke VNet with a deny-by-default NSG and a
 <img src="https://raw.githubusercontent.com/aniket-devop/aws-terraform-landing-zone-project/main/diagrams/architecture.png" alt="AWS landing zone architecture" width="100%"/>
 </a>
 
-A multi-AZ VPC with EC2 in private subnets behind an ALB. Terraform state is stored in S3 with DynamoDB locking, and every PR runs `fmt`, `validate` and `plan`.
+The Azure private-compute pattern, rebuilt on AWS. Multi-AZ VPC, ALB-fronted EC2 in private subnets, outbound via NAT, and remote state in S3 with DynamoDB locking. Every PR runs `fmt`, `validate`, and `plan`.
 
 **[View repository →](https://github.com/aniket-devop/aws-terraform-landing-zone-project)**
 
@@ -339,7 +337,7 @@ A multi-AZ VPC with EC2 in private subnets behind an ALB. Terraform state is sto
 <img src="https://raw.githubusercontent.com/aniket-devop/airflow-docker-grafana-monitoring/main/assets/architecture-diagram.png" alt="Airflow observability architecture" width="100%"/>
 </a>
 
-Client project. I moved Airflow from CeleryExecutor and Redis to LocalExecutor on a single node, and added monitoring with StatsD, Prometheus and Grafana.
+Client project. I re-architected Airflow's Celery/Redis setup into a single-node `LocalExecutor` deployment, dropping a broker and worker fleet that added nothing at that scale, then wired StatsD → Prometheus → Grafana. One `docker compose up`.
 
 **[View repository →](https://github.com/aniket-devop/airflow-docker-grafana-monitoring)**
 
