@@ -386,6 +386,5 @@ Happy to compare notes on Terraform module design, AKS networking, or GitOps pat
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=aniket-devop&label=Profile+Views&color=0e75b6&style=flat-square" alt="Profile views"/>
 
 </div>
