@@ -1,18 +1,21 @@
 <div align="center">
 
-<img src="./banner.gif" alt="Aniket Kumar, DevOps Engineer. Cloud, IaC, GitOps, CI/CD." width="100%"/>
+<img src="./banner.gif" alt="Aniket Kumar, DevOps Engineer. From commit to cloud: automated, secured, observed." width="100%"/>
 
 <br/>
 
-**DevOps Engineer with 2 years in Azure: Terraform, AKS, CI/CD and GitOps. Immediate joiner.**
-
-[![Resume](https://img.shields.io/badge/Resume-PDF-2ea043?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/aniket-devop/aniket-devop/blob/main/Aniket_Kumar_Resume.pdf) [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aniketkmr484@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://linkedin.com/in/aniket484) [![Medium](https://img.shields.io/badge/Medium-Articles-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@aniketkmr484)
+<a href="https://linkedin.com/in/aniket484"><img src="https://skillicons.dev/icons?i=linkedin" width="32" height="32" alt="LinkedIn"/></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/aniket-devop"><img src="https://cdn.simpleicons.org/github/181717" width="32" height="32" alt="GitHub"/></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://medium.com/@aniketkmr484"><img src="https://cdn.simpleicons.org/medium/000000" width="32" height="32" alt="Medium"/></a>
+<a href="https://medium.com/@aniketkmr484"><b>Medium</b></a>
 
 ![Open to roles](https://img.shields.io/badge/Open_to-DevOps_/_Cloud_roles-2ea043?style=for-the-badge)
 
 <br/>
 
-| ☁️ **2 clouds** | 🏗️ **6 real projects** | 🔁 **Git-only rollback** | 📡 **27 simulated assets** |
+| ☁️ **2 clouds** | 🏗️ **6 real projects** | 🔁 **Git-only rollback** | 📡 **27 assets streaming live** |
 |:---:|:---:|:---:|:---:|
 | Azure (primary) + AWS | Terraform · K8s · GitOps | Verified with ArgoCD | Running on AKS |
 
@@ -22,9 +25,12 @@
 
 ## 👋 About
 
-My hands-on work covers Azure infrastructure, Terraform, CI/CD, Kubernetes, and DevSecOps. At **DevOps Insiders** I work on Azure provisioning and pipeline automation.
+DevOps Engineer with 2 years of hands-on experience in Azure infrastructure, Terraform, CI/CD, Kubernetes, and DevSecOps. At **DevOps Insiders** I work on Azure provisioning and pipeline automation.
 
 On my own time I build things that actually run: a live AKS platform, a GitOps pipeline with Git-only rollback, a hub-and-spoke Azure network. I'd rather find where a design breaks on my own dime than on a client's.
+
+> [!NOTE]
+> Every project below states its limits openly. Gaps are in each repo's roadmap, not hidden.
 
 📍 Bengaluru, India &nbsp;·&nbsp; 🎓 BCA, Chandigarh Group of Colleges
 
@@ -271,10 +277,6 @@ A two-repo GitOps setup. One repo owns the FastAPI app and its pipeline; the oth
 
 ---
 
-<details>
-<summary><b>📂 More projects: Azure network foundation, AWS landing network, Airflow observability</b></summary>
-<br/>
-
 ### 🛡️ 4 · Azure Terraform Network Foundation
 **Hub-and-spoke, deny-by-default, no public IPs on compute.**
 
@@ -342,8 +344,6 @@ Client project. I re-architected Airflow's Celery/Redis setup into a single-node
 </td>
 </tr>
 </table>
-
-</details>
 
 <br/>
 
