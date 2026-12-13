@@ -1,10 +1,6 @@
 <div align="center">
 
-# Aniket Kumar
-
-<a href="https://github.com/aniket-devop">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=DevOps+Engineer+%7C+Cloud+Infrastructure+%7C+Automation;I+make+infrastructure+boring+in+the+right+way.;Terraform+%C2%B7+AKS+%C2%B7+GitOps+%C2%B7+Observability" alt="DevOps Engineer | Cloud Infrastructure | Automation. I make infrastructure boring in the right way."/>
-</a>
+<img src="./banner.gif" alt="Aniket Kumar, DevOps Engineer. From commit to cloud: automated, secured, observed." width="100%"/>
 
 <br/>
 
