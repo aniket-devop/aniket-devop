@@ -369,47 +369,6 @@ Client project. I re-architected Airflow's Celery/Redis setup into a single-node
 
 <br/>
 
-## What I Bring
-
-<table>
-<tr>
-<td align="center" width="33%">
-<img src="https://skillicons.dev/icons?i=terraform&theme=dark" width="48" alt="Terraform"/><br/><br/>
-<b>Reproducible infrastructure</b><br/>
-<sub>Modular Terraform with remote state,<br/>no manual console changes</sub>
-</td>
-<td align="center" width="33%">
-<img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="48" alt="GitHub Actions"/><br/><br/>
-<b>Pipelines with security gates</b><br/>
-<sub>Trivy, tfsec and Checkov run<br/>before anything ships</sub>
-</td>
-<td align="center" width="33%">
-<img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" alt="Git"/><br/><br/>
-<b>Git-based rollbacks</b><br/>
-<sub>Argo CD reconciles from Git,<br/>rollback is a <code>git revert</code></sub>
-</td>
-</tr>
-<tr>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=kubernetes&theme=dark" width="48" alt="Kubernetes"/><br/><br/>
-<b>Kubernetes delivery</b><br/>
-<sub>AKS deployments with Docker and Helm</sub>
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=grafana&theme=dark" width="48" alt="Grafana"/><br/><br/>
-<b>Observability</b><br/>
-<sub>Prometheus and Grafana dashboards<br/>for apps, pods and infrastructure</sub>
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=azure&theme=dark" width="48" alt="Azure"/><br/><br/>
-<b>Azure-first cloud</b><br/>
-<sub>Landing zones, hub-and-spoke networking,<br/>AWS at project level</sub>
-</td>
-</tr>
-</table>
-
-<br/>
-
 ## Let's Talk
 
 ![Status](https://img.shields.io/badge/Status-Open_to_work-2ea043?style=flat-square)
