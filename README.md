@@ -26,7 +26,7 @@
 
 <br/>
 
-## 👋 About
+## About
 
 I'm a **DevOps Engineer at DevOps Insiders** (Nov 2024 – Present), delivering Azure infrastructure and CI/CD automation for an **Industrial IoT monitoring application** used by a UK-based refinery client.
 
@@ -48,15 +48,15 @@ I am following a structured path to bring AI agents into infrastructure and oper
 - **Agents:** multi-step workflows with LangChain, LangGraph, MCP and A2A
 - **Production readiness:** cost control, tracing and guardrails with LiteLLM, Langfuse, LangSmith and Guardrails AI
 
-📍 Bengaluru, India &nbsp;·&nbsp; 🎓 BCA, Chandigarh Group of Colleges
+Bengaluru, India &nbsp;·&nbsp; BCA, Chandigarh Group of Colleges
 
 <br/>
 
-## 🔄 How I Ship
+## How I Ship
 
 <div align="center">
 
-| &#x1F4DD; Commit | &#x1F50D; Validate | &#x1F4E6; Build | &#x1F680; Deploy | &#x1F4CA; Observe |
+| Commit | Validate | Build | Deploy | Observe |
 |:---:|:---:|:---:|:---:|:---:|
 | Git<br/>Pull Request | Terraform checks<br/>pytest &middot; Trivy | Docker<br/>GitHub Actions<br/>Azure DevOps | Argo CD<br/>Helm<br/>Kubernetes | Prometheus<br/>Grafana |
 
@@ -145,9 +145,9 @@ I am following a structured path to bring AI agents into infrastructure and oper
 
 <br/>
 
-## 🏗️ Featured Projects
+## Featured Projects
 
-### ⭐ 1 · Axion Intelligence Platform
+### 1 · Axion Intelligence Platform
 **IoT monitoring dashboard on AKS, built with Terraform and GitHub Actions.**
 
 <a href="https://github.com/aniket-devop/axion-cloud-infrastructure/blob/main/docs/demo/axion-deployment-demo.mp4">
@@ -158,7 +158,7 @@ I am following a structured path to bring AI agents into infrastructure and oper
 27 simulated industrial assets stream telemetry every 5 seconds into a live dashboard with 3D digital twins and real-time health scoring. Terraform provisions Azure, GitHub Actions builds images into ACR, and Kubernetes manifests roll the workloads onto AKS.
 
 <details>
-<summary><b>⚙️ Key engineering decisions</b></summary>
+<summary><b>Key engineering decisions</b></summary>
 <br/>
 
 - Terraform `for_each` over an `environments` map: one module tree renders dev, staging, and prod
@@ -170,12 +170,7 @@ I am following a structured path to bring AI agents into infrastructure and oper
 **Limitations:** Terraform workflow is plan-only; DB credentials are inline. Key Vault, PVC, and Ingress/TLS are on the roadmap.
 </details>
 
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![AKS](https://img.shields.io/badge/AKS-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+**Stack:** Terraform &middot; AKS &middot; GitHub Actions &middot; FastAPI &middot; React &middot; PostgreSQL
 
 **[View repository →](https://github.com/aniket-devop/axion-cloud-infrastructure)**
 
@@ -183,7 +178,7 @@ I am following a structured path to bring AI agents into infrastructure and oper
 
 ---
 
-### 🛡️ 2 · Azure Landing Zone & DevSecOps
+### 2 · Azure Landing Zone & DevSecOps
 **Terraform landing zone and Azure DevOps pipelines for a 3-tier IoT application.**
 
 ```mermaid
@@ -207,7 +202,7 @@ flowchart LR
 A three-tier Azure platform for an Industrial IoT monitoring system in petroleum refineries. I designed the Landing Zone with modular Terraform and built the Azure DevOps pipelines that ship infrastructure and application (frontend, backend, database) through Dev, Test and Prod with manual approval gates.
 
 <details>
-<summary><b>⚙️ Key engineering decisions</b></summary>
+<summary><b>Key engineering decisions</b></summary>
 <br/>
 
 - `terraform validate`, tfsec, TFLint and Infracost all run before apply, then plan review and manual approval
@@ -219,12 +214,7 @@ A three-tier Azure platform for an Industrial IoT monitoring system in petroleum
 **Limitations:** the application code was written by the wider dev team; this repo covers the platform and delivery pipelines.
 </details>
 
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
-![tfsec](https://img.shields.io/badge/tfsec-0B3D91?style=flat-square)
-![Infracost](https://img.shields.io/badge/Infracost-FF6B35?style=flat-square)
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqubeserver&logoColor=white)
-![Liquibase](https://img.shields.io/badge/Liquibase-2962FF?style=flat-square&logo=liquibase&logoColor=white)
+**Stack:** Terraform &middot; Azure DevOps &middot; tfsec &middot; Infracost &middot; SonarQube &middot; Liquibase
 
 **[View repository →](https://github.com/aniket-devop/azure-landing-zone-devsecops)**
 
@@ -232,7 +222,7 @@ A three-tier Azure platform for an Industrial IoT monitoring system in petroleum
 
 ---
 
-### 🔁 3 · GitOps CI/CD + Observability Pipeline
+### 3 · GitOps CI/CD + Observability Pipeline
 **CI with GitHub Actions, deployment with Argo CD, monitoring with Prometheus and Grafana.**
 
 ```mermaid
@@ -269,7 +259,7 @@ flowchart LR
 A two-repo GitOps setup. One repo owns the FastAPI app and its pipeline; the other owns the desired cluster state that Argo CD reconciles. The app is instrumented with OpenTelemetry, so every deploy ships with traces, RED metrics, dashboards and Slack alerts.
 
 <details>
-<summary><b>⚙️ Key engineering decisions</b></summary>
+<summary><b>Key engineering decisions</b></summary>
 <br/>
 
 - Trivy `CRITICAL` gate hard-fails the build before an image reaches GHCR
@@ -284,7 +274,7 @@ A two-repo GitOps setup. One repo owns the FastAPI app and its pipeline; the oth
 </details>
 
 <details>
-<summary><b>🖼️ Full architecture diagram</b></summary>
+<summary><b>Full architecture diagram</b></summary>
 <br/>
 
 <a href="https://github.com/aniket-devop/gitops-kubernetes-config">
@@ -292,15 +282,7 @@ A two-repo GitOps setup. One repo owns the FastAPI app and its pipeline; the oth
 </a>
 </details>
 
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
-![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Jaeger](https://img.shields.io/badge/Jaeger-66CFE3?style=flat-square&logo=jaeger&logoColor=black)
+**Stack:** GitHub Actions &middot; Trivy &middot; Helm &middot; Argo CD &middot; Docker &middot; OpenTelemetry &middot; Prometheus &middot; Grafana &middot; Jaeger
 
 **[App repo →](https://github.com/aniket-devop/gitops-ci-pipeline)** &nbsp;·&nbsp; **[GitOps repo →](https://github.com/aniket-devop/gitops-kubernetes-config)**
 
@@ -308,7 +290,7 @@ A two-repo GitOps setup. One repo owns the FastAPI app and its pipeline; the oth
 
 ---
 
-### 🛡️ 4 · Azure Terraform Network Foundation
+### 4 · Azure Terraform Network Foundation
 **Hub-and-spoke network on Azure with Firewall, Bastion and Key Vault.**
 
 <a href="https://github.com/aniket-devop/azure-network-foundation-terraform">
@@ -318,7 +300,7 @@ A two-repo GitOps setup. One repo owns the FastAPI app and its pipeline; the oth
 A hub VNet (Firewall and Bastion), a spoke VNet with a deny-by-default NSG and an AKS-ready subnet, and an RBAC-authorized Key Vault. Deployable to `dev` and `prod` from one Terraform configuration.
 
 <details>
-<summary><b>⚙️ Key engineering decisions</b></summary>
+<summary><b>Key engineering decisions</b></summary>
 <br/>
 
 - Route table forces AKS egress through the Firewall, so its rules are actually enforced
@@ -330,10 +312,7 @@ A hub VNet (Firewall and Bastion), a spoke VNet with a deny-by-default NSG and a
 **Limitations:** sandbox-scale, not a full landing zone. CI runs `fmt`, `init`, and `validate` only.
 </details>
 
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![Azure Firewall](https://img.shields.io/badge/Azure_Firewall-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Key Vault](https://img.shields.io/badge/Key_Vault-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+**Stack:** Terraform &middot; Azure Firewall &middot; Key Vault &middot; GitHub Actions
 
 **[View repository →](https://github.com/aniket-devop/azure-network-foundation-terraform)**
 
@@ -341,13 +320,13 @@ A hub VNet (Firewall and Bastion), a spoke VNet with a deny-by-default NSG and a
 
 ---
 
-### 🧪 5 · More Builds
+### 5 · More Builds
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**☁️ AWS Landing Network**<br/>
+**AWS Landing Network**<br/>
 <sub>Terraform · VPC · ALB · EC2 · S3 · DynamoDB</sub>
 
 <a href="https://github.com/aniket-devop/aws-terraform-landing-zone-project">
@@ -361,7 +340,7 @@ A multi-AZ VPC with EC2 in private subnets behind an ALB. Terraform state is sto
 </td>
 <td width="50%" valign="top">
 
-**📊 Airflow Observability Pipeline**<br/>
+**Airflow Observability Pipeline**<br/>
 <sub>Docker Compose · Airflow · StatsD · Prometheus · Grafana</sub>
 
 <a href="https://github.com/aniket-devop/airflow-docker-grafana-monitoring">
@@ -385,7 +364,7 @@ Client project. I moved Airflow from CeleryExecutor and Redis to LocalExecutor o
 </td>
 <td width="45%" valign="top">
 
-**🩺 Self-Healing Azure Automation (IYAV)**<br/>
+**Self-Healing Azure Automation (IYAV)**<br/>
 <sub>Python · Flask · pytest · ServiceNow mock</sub>
 
 A local proof of concept for post-production incident handling: alert, correlate, diagnose, dry-run remediation, verify recovery, then close a mock ServiceNow ticket. 10 simulated scenarios and 92 tests. It never touches a real subscription.
@@ -400,7 +379,7 @@ A local proof of concept for post-production incident handling: alert, correlate
 
 <br/>
 
-## 📈 GitHub Activity
+## GitHub Activity
 
 <div align="center">
 
