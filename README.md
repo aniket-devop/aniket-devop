@@ -28,28 +28,18 @@
 
 ## 👋 About
 
-My hands-on work covers Azure infrastructure, Terraform, CI/CD, Kubernetes, and DevSecOps. At **DevOps Insiders** I work on Azure provisioning and pipeline automation.
+I'm a **DevOps Engineer at DevOps Insiders** (Nov 2024 – Present), delivering Azure infrastructure and CI/CD automation for an **Industrial IoT monitoring application** used by a UK-based refinery client.
 
-On my own time I build things that actually run: a live AKS platform, a GitOps pipeline with Git-only rollback, a hub-and-spoke Azure network. I'd rather find where a design breaks on my own dime than on a client's.
+- 🚀 Built and maintain **6+ CI/CD pipelines** on Azure DevOps and GitHub Actions across Dev, QA and Staging
+- 🏗️ Cut environment provisioning from **about 1 day to under 30 minutes** with reusable Terraform modules and remote state
+- 🛡️ Added **5 automated checks** (fmt/validate, TFLint, tfsec, Checkov, SonarQube) to catch issues before deployment
+- ☸️ Deploy and support **production workloads on AKS** with Docker and Helm, fixing root causes of failures such as CrashLoopBackOff
+- 📊 Built **Prometheus and Grafana** dashboards for application, pod and infrastructure health
+- 💰 Reduced cloud cost by **about 20%** through VM right-sizing, unused resource cleanup and scheduled start/stop for non-prod
+
+On my own time I build things that actually run: an AKS platform, a GitOps pipeline with Git-only rollback, and a hub-and-spoke Azure network. I'd rather find where a design breaks on my own dime than on a client's.
 
 📍 Bengaluru, India &nbsp;·&nbsp; 🎓 BCA, Chandigarh Group of Colleges
-
-<br/>
-
-## 💼 Experience
-
-**DevOps Engineer** · DevOps Insiders &nbsp;|&nbsp; Nov 2024 – Present<br/>
-<sub>Industrial IoT monitoring application for a UK-based refinery client</sub>
-
-- Built and maintained 6+ CI/CD pipelines on Azure DevOps and GitHub Actions across Dev, QA and Staging
-- Provisioned Azure infrastructure with reusable Terraform modules and remote state; added 4 automated checks (fmt/validate, TFLint, tfsec, Checkov) to CI/CD
-- Deployed containerized services on AKS with Docker and Helm; built Prometheus and Grafana dashboards for application, pod and infrastructure health
-
-**DevOps Engineer** · Freelance &nbsp;|&nbsp; Jul 2026 – Aug 2026<br/>
-<sub>Airflow Observability Pipeline</sub>
-
-- Delivered a single-node Apache Airflow setup on Docker Compose (8 services), migrating from CeleryExecutor + Redis to LocalExecutor + PostgreSQL
-- Built Airflow-to-Grafana monitoring with StatsD, Prometheus and Grafana, and verified ~129 airflow_* metrics
 
 <br/>
 
