@@ -39,6 +39,8 @@ I'm a **DevOps Engineer at DevOps Insiders** (Nov 2024 – Present), delivering 
 
 On my own time I build things that actually run: an AKS platform, a GitOps pipeline with Git-only rollback, and a hub-and-spoke Azure network. I'd rather find where a design breaks on my own dime than on a client's.
 
+Lately I have been learning AI/ML, LLMs, RAG, agentic AI and MCP. I want to use them to cut down repetitive work in DevOps.
+
 📍 Bengaluru, India &nbsp;·&nbsp; 🎓 BCA, Chandigarh Group of Colleges
 
 <br/>
