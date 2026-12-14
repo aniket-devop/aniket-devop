@@ -39,7 +39,14 @@ I'm a **DevOps Engineer at DevOps Insiders** (Nov 2024 – Present), delivering 
 
 On my own time I build things that actually run: an AKS platform, a GitOps pipeline with Git-only rollback, and a hub-and-spoke Azure network. I'd rather find where a design breaks on my own dime than on a client's.
 
-My AI learning path: Python, then RAG and vector search, then agents with LangGraph and MCP, then LLM monitoring and guardrails.
+**Where I am heading: AI for DevOps and cloud**
+
+I am following a structured path to bring AI agents into infrastructure and operations work:
+
+- **Foundation:** Python, Pydantic and FastAPI for clean, asynchronous services
+- **Knowledge retrieval:** RAG pipelines with pgvector, Chroma and Qdrant, automated with n8n
+- **Agents:** multi-step workflows with LangChain, LangGraph, MCP and A2A
+- **Production readiness:** cost control, tracing and guardrails with LiteLLM, Langfuse, LangSmith and Guardrails AI
 
 📍 Bengaluru, India &nbsp;·&nbsp; 🎓 BCA, Chandigarh Group of Colleges
 
