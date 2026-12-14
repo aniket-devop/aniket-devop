@@ -30,12 +30,12 @@
 
 I'm a **DevOps Engineer at DevOps Insiders** (Nov 2024 – Present), delivering Azure infrastructure and CI/CD automation for an **Industrial IoT monitoring application** used by a UK-based refinery client.
 
-- 🚀 Built and maintain **6+ CI/CD pipelines** on Azure DevOps and GitHub Actions across Dev, QA and Staging
-- 🏗️ Cut environment provisioning from **about 1 day to under 30 minutes** with reusable Terraform modules and remote state
-- 🛡️ Added **5 automated checks** (fmt/validate, TFLint, tfsec, Checkov, SonarQube) to catch issues before deployment
-- ☸️ Deploy and support **production workloads on AKS** with Docker and Helm, fixing root causes of failures such as CrashLoopBackOff
-- 📊 Built **Prometheus and Grafana** dashboards for application, pod and infrastructure health
-- 💰 Reduced cloud cost by **about 20%** through VM right-sizing, unused resource cleanup and scheduled start/stop for non-prod
+- Built and maintain **6+ CI/CD pipelines** on Azure DevOps and GitHub Actions across Dev, QA and Staging
+- Cut environment provisioning from **about 1 day to under 30 minutes** with reusable Terraform modules and remote state
+- Added **5 automated checks** (fmt/validate, TFLint, tfsec, Checkov, SonarQube) to catch issues before deployment
+- Deploy and support **production workloads on AKS** with Docker and Helm, fixing root causes of failures such as CrashLoopBackOff
+- Built **Prometheus and Grafana** dashboards for application, pod and infrastructure health
+- Reduced cloud cost by **about 20%** through VM right-sizing, unused resource cleanup and scheduled start/stop for non-prod
 
 On my own time I build things that actually run: an AKS platform, a GitOps pipeline with Git-only rollback, and a hub-and-spoke Azure network. I'd rather find where a design breaks on my own dime than on a client's.
 
