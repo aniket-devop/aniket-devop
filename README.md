@@ -39,8 +39,6 @@ I'm a **DevOps Engineer at DevOps Insiders** (Nov 2024 – Present), delivering 
 
 On my own time I build things that actually run: an AKS platform, a GitOps pipeline with Git-only rollback, and a hub-and-spoke Azure network. I'd rather find where a design breaks on my own dime than on a client's.
 
-Lately I have been learning AI/ML, LLMs, RAG, agentic AI and MCP. I want to use them to cut down repetitive work in DevOps.
-
 📍 Bengaluru, India &nbsp;·&nbsp; 🎓 BCA, Chandigarh Group of Colleges
 
 <br/>
@@ -106,6 +104,10 @@ Lately I have been learning AI/ML, LLMs, RAG, agentic AI and MCP. I want to use 
 <td align="center"><img src="https://raw.githubusercontent.com/bridgecrewio/checkov/main/docs/web/images/checkov_blue_logo.png" width="80" alt="Checkov"/><br/><sub>Checkov</sub></td>
 <td align="center"><img src="https://cdn.simpleicons.org/sonarqubeserver" width="40" height="40" alt="SonarQube"/><br/><sub>SonarQube</sub></td>
 <td align="center"><img src="https://cdn.simpleicons.org/infracost" width="40" height="40" alt="Infracost"/><br/><sub>Infracost</sub></td>
+</tr>
+<tr>
+<td><b>AI (Learning)</b></td>
+<td colspan="6">AI/ML &nbsp;&middot;&nbsp; LLMs &nbsp;&middot;&nbsp; RAG &nbsp;&middot;&nbsp; Agentic AI &nbsp;&middot;&nbsp; MCP</td>
 </tr>
 </table>
 
