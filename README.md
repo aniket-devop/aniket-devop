@@ -118,10 +118,10 @@ My AI learning path: Python, then RAG and vector search, then agents with LangGr
 </tr>
 <tr>
 <td><b>RAG</b><br/><sub>learning</sub></td>
-<td align="center"><img src="https://github.com/pgvector.png?size=80" width="40" height="40" alt="pgvector"/><br/><sub>pgvector</sub></td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="pgvector"/><br/><sub>pgvector</sub></td>
 <td align="center"><img src="https://github.com/chroma-core.png?size=80" width="40" height="40" alt="Chroma"/><br/><sub>Chroma</sub></td>
-<td align="center"><img src="https://cdn.simpleicons.org/qdrant/DC244C" width="40" height="40" alt="Qdrant"/><br/><sub>Qdrant</sub></td>
-<td align="center"><img src="https://cdn.simpleicons.org/n8n/EA4B71" width="40" height="40" alt="n8n"/><br/><sub>n8n</sub></td>
+<td align="center"><img src="./assets/icons/qdrant.png" width="40" height="40" alt="Qdrant"/><br/><sub>Qdrant</sub></td>
+<td align="center"><img src="./assets/icons/n8n.png" width="40" height="40" alt="n8n"/><br/><sub>n8n</sub></td>
 <td></td><td></td>
 </tr>
 <tr>
