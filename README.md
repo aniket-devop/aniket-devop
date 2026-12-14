@@ -48,7 +48,7 @@ I am following a structured path to bring AI agents into infrastructure and oper
 - **Agents:** multi-step workflows with LangChain, LangGraph, MCP and A2A
 - **Production readiness:** cost control, tracing and guardrails with LiteLLM, Langfuse, LangSmith and Guardrails AI
 
-Bengaluru, India &nbsp;·&nbsp; BCA, Chandigarh Group of Colleges
+&#x1F4CD; Bengaluru, India &nbsp;·&nbsp; BCA, Chandigarh Group of Colleges
 
 <br/>
 
