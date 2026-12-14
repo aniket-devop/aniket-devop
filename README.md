@@ -386,17 +386,6 @@ A local proof of concept for post-production incident handling: alert, correlate
 
 ## Let's Talk
 
-![Status](https://img.shields.io/badge/Status-Open_to_work-2ea043?style=flat-square)
-![Role](https://img.shields.io/badge/Role-DevOps_/_Cloud_Engineer-0078D4?style=flat-square)
-![Location](https://img.shields.io/badge/Location-Bengaluru_/_Remote-555555?style=flat-square)
-![Notice](https://img.shields.io/badge/Notice_period-Immediate-555555?style=flat-square)
-
-<br/>
-
-Happy to compare notes on Terraform module design, AKS networking, or GitOps patterns.
-
-<br/>
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/aniket484) [![Email](https://img.shields.io/badge/Email-aniketkmr484@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:aniketkmr484@gmail.com) [![Resume](https://img.shields.io/badge/Resume-PDF-2ea043?style=flat&logo=adobeacrobatreader&logoColor=white)](https://github.com/aniket-devop/aniket-devop/blob/main/Aniket_Kumar_Resume.pdf)
 
 <br/>
