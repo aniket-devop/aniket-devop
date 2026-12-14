@@ -52,20 +52,6 @@ Bengaluru, India &nbsp;·&nbsp; BCA, Chandigarh Group of Colleges
 
 <br/>
 
-## How I Ship
-
-<div align="center">
-
-| Commit | Validate | Build | Deploy | Observe |
-|:---:|:---:|:---:|:---:|:---:|
-| Git<br/>Pull Request | Terraform checks<br/>pytest &middot; Trivy | Docker<br/>GitHub Actions<br/>Azure DevOps | Argo CD<br/>Helm<br/>Kubernetes | Prometheus<br/>Grafana |
-
-**Rollback = `git revert`** &nbsp;&middot;&nbsp; **Prod = manual approval**
-
-</div>
-
-<br/>
-
 ## Tech Stack
 
 <table>
