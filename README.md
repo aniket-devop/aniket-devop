@@ -45,13 +45,15 @@ On my own time I build things that actually run: an AKS platform, a GitOps pipel
 
 ## 🔄 How I Ship
 
-```mermaid
-flowchart LR
-    A["📝 Commit<br/>git · PR"] --> B["🔍 Validate + Scan<br/>terraform · pytest · Trivy"]
-    B --> C["📦 Build<br/>Docker · GitHub Actions"]
-    C --> D["🚀 Reconcile<br/>Argo CD · AKS · Helm"]
-    D --> E["📊 Observe<br/>Prometheus · Grafana"]
-```
+<div align="center">
+
+| &#x1F4DD; Commit | &#x1F50D; Validate | &#x1F4E6; Build | &#x1F680; Deploy | &#x1F4CA; Observe |
+|:---:|:---:|:---:|:---:|:---:|
+| Git<br/>Pull Request | Terraform checks<br/>pytest &middot; Trivy | Docker<br/>GitHub Actions<br/>Azure DevOps | Argo CD<br/>Helm<br/>Kubernetes | Prometheus<br/>Grafana |
+
+**Rollback = `git revert`** &nbsp;&middot;&nbsp; **Prod = manual approval**
+
+</div>
 
 <br/>
 
