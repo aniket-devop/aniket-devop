@@ -370,6 +370,19 @@ A local proof of concept for post-production incident handling: alert, correlate
 
 <br/>
 
+## AI Engineering Roadmap
+
+| Phase | Focus | Tools | Status |
+|:---:|---|---|:---:|
+| 1 | Python for AI | Python, Pydantic, FastAPI | Next |
+| 2 | RAG and vector search | pgvector, Chroma, Qdrant, n8n | Planned |
+| 3 | Agents and tooling | LangChain, LangGraph, MCP, A2A | Planned |
+| 4 | Governance and gateways | LiteLLM, Langfuse, LangSmith, Guardrails AI | Planned |
+
+Completed so far: introductory sessions on agentic AI and enterprise agent architecture.
+
+<br/>
+
 ## 📈 GitHub Activity
 
 <div align="center">
