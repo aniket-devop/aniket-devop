@@ -39,6 +39,8 @@ I'm a **DevOps Engineer at DevOps Insiders** (Nov 2024 – Present), delivering 
 
 On my own time I build things that actually run: an AKS platform, a GitOps pipeline with Git-only rollback, and a hub-and-spoke Azure network. I'd rather find where a design breaks on my own dime than on a client's.
 
+My AI learning path: Python, then RAG and vector search, then agents with LangGraph and MCP, then LLM monitoring and guardrails.
+
 📍 Bengaluru, India &nbsp;·&nbsp; 🎓 BCA, Chandigarh Group of Colleges
 
 <br/>
@@ -106,8 +108,29 @@ On my own time I build things that actually run: an AKS platform, a GitOps pipel
 <td align="center"><img src="https://cdn.simpleicons.org/infracost" width="40" height="40" alt="Infracost"/><br/><sub>Infracost</sub></td>
 </tr>
 <tr>
-<td><b>AI (Learning)</b></td>
-<td colspan="6">AI/ML &nbsp;&middot;&nbsp; LLMs &nbsp;&middot;&nbsp; RAG &nbsp;&middot;&nbsp; Agentic AI &nbsp;&middot;&nbsp; MCP</td>
+<td><b>AI Agents</b><br/><sub>learning</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/langchain/1C8C6A" width="40" height="40" alt="LangChain"/><br/><sub>LangChain</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/langgraph/1C8C6A" width="40" height="40" alt="LangGraph"/><br/><sub>LangGraph</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/modelcontextprotocol/6E7681" width="40" height="40" alt="MCP"/><br/><sub>MCP</sub></td>
+<td align="center"><img src="https://github.com/a2aproject.png?size=80" width="40" height="40" alt="A2A"/><br/><sub>A2A</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/pydantic/E92063" width="40" height="40" alt="Pydantic"/><br/><sub>Pydantic</sub></td>
+<td></td>
+</tr>
+<tr>
+<td><b>RAG</b><br/><sub>learning</sub></td>
+<td align="center"><img src="https://github.com/pgvector.png?size=80" width="40" height="40" alt="pgvector"/><br/><sub>pgvector</sub></td>
+<td align="center"><img src="https://github.com/chroma-core.png?size=80" width="40" height="40" alt="Chroma"/><br/><sub>Chroma</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/qdrant/DC244C" width="40" height="40" alt="Qdrant"/><br/><sub>Qdrant</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/n8n/EA4B71" width="40" height="40" alt="n8n"/><br/><sub>n8n</sub></td>
+<td></td><td></td>
+</tr>
+<tr>
+<td><b>LLMOps</b><br/><sub>learning</sub></td>
+<td align="center"><img src="https://github.com/BerriAI.png?size=80" width="40" height="40" alt="LiteLLM"/><br/><sub>LiteLLM</sub></td>
+<td align="center"><img src="https://github.com/langfuse.png?size=80" width="40" height="40" alt="Langfuse"/><br/><sub>Langfuse</sub></td>
+<td align="center"><img src="https://github.com/langchain-ai.png?size=80" width="40" height="40" alt="LangSmith"/><br/><sub>LangSmith</sub></td>
+<td align="center"><img src="https://github.com/guardrails-ai.png?size=80" width="40" height="40" alt="Guardrails AI"/><br/><sub>Guardrails AI</sub></td>
+<td></td><td></td>
 </tr>
 </table>
 
@@ -367,19 +390,6 @@ A local proof of concept for post-production incident handling: alert, correlate
 </table>
 
 <sub>Also in my repos, as documentation: [Git branching and CI/CD strategy](https://github.com/aniket-devop/git-branching-cicd-strategy) (trunk-based + Git Flow with pipelines) · [Enterprise DNS on Azure](https://github.com/aniket-devop/enterprise-dns-architecture)</sub>
-
-<br/>
-
-## AI Engineering Roadmap
-
-| Phase | Focus | Tools | Status |
-|:---:|---|---|:---:|
-| 1 | Python for AI | Python, Pydantic, FastAPI | Next |
-| 2 | RAG and vector search | pgvector, Chroma, Qdrant, n8n | Planned |
-| 3 | Agents and tooling | LangChain, LangGraph, MCP, A2A | Planned |
-| 4 | Governance and gateways | LiteLLM, Langfuse, LangSmith, Guardrails AI | Planned |
-
-Completed so far: introductory sessions on agentic AI and enterprise agent architecture.
 
 <br/>
 
