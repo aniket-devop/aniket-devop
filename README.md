@@ -109,11 +109,11 @@ My AI learning path: Python, then RAG and vector search, then agents with LangGr
 </tr>
 <tr>
 <td><b>AI Agents</b><br/><sub>learning</sub></td>
-<td align="center"><img src="https://cdn.simpleicons.org/langchain/1C8C6A" width="40" height="40" alt="LangChain"/><br/><sub>LangChain</sub></td>
-<td align="center"><img src="https://cdn.simpleicons.org/langgraph/1C8C6A" width="40" height="40" alt="LangGraph"/><br/><sub>LangGraph</sub></td>
-<td align="center"><img src="https://cdn.simpleicons.org/modelcontextprotocol/6E7681" width="40" height="40" alt="MCP"/><br/><sub>MCP</sub></td>
+<td align="center"><img src="./assets/icons/langchain.png" width="40" height="40" alt="LangChain"/><br/><sub>LangChain</sub></td>
+<td align="center"><img src="./assets/icons/langgraph.png" width="40" height="40" alt="LangGraph"/><br/><sub>LangGraph</sub></td>
+<td align="center"><img src="./assets/icons/mcp.png" width="40" height="40" alt="MCP"/><br/><sub>MCP</sub></td>
 <td align="center"><img src="https://github.com/a2aproject.png?size=80" width="40" height="40" alt="A2A"/><br/><sub>A2A</sub></td>
-<td align="center"><img src="https://cdn.simpleicons.org/pydantic/E92063" width="40" height="40" alt="Pydantic"/><br/><sub>Pydantic</sub></td>
+<td align="center"><img src="./assets/icons/pydantic.png" width="40" height="40" alt="Pydantic"/><br/><sub>Pydantic</sub></td>
 <td></td>
 </tr>
 <tr>
