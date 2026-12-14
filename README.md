@@ -348,22 +348,25 @@ Client project. I moved Airflow from CeleryExecutor and Redis to LocalExecutor o
 
 </td>
 </tr>
+</table>
+
+<table>
 <tr>
-<td width="50%" valign="top">
-
-**🩺 Self-Healing Azure Automation (IYAV)**<br/>
-<sub>Python · Flask · pytest · ServiceNow mock</sub>
-
+<td width="55%" valign="middle">
 <a href="https://github.com/aniket-devop/Azure-Landing-Zone-Post-Production-Automation-">
 <img src="https://raw.githubusercontent.com/aniket-devop/Azure-Landing-Zone-Post-Production-Automation-/main/docs/screenshots/01-dashboard-pipeline-resolved.png" alt="IYAV self-healing dashboard" width="100%"/>
 </a>
+</td>
+<td width="45%" valign="top">
+
+**🩺 Self-Healing Azure Automation (IYAV)**<br/>
+<sub>Python · Flask · pytest · ServiceNow mock</sub>
 
 A local proof of concept for post-production incident handling: alert, correlate, diagnose, dry-run remediation, verify recovery, then close a mock ServiceNow ticket. 10 simulated scenarios and 92 tests. It never touches a real subscription.
 
 **[View repository →](https://github.com/aniket-devop/Azure-Landing-Zone-Post-Production-Automation-)**
 
 </td>
-<td width="50%"></td>
 </tr>
 </table>
 
