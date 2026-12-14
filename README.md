@@ -18,7 +18,7 @@
 
 <br/>
 
-| ☁️ **2 clouds** | 🏗️ **8 real projects** | 🔁 **Git-only rollback** | 📡 **27 simulated assets** |
+| ☁️ **2 clouds** | 🏗️ **7 real projects** | 🔁 **Git-only rollback** | 📡 **27 simulated assets** |
 |:---:|:---:|:---:|:---:|
 | Azure (primary) + AWS | Terraform · K8s · GitOps | Verified with ArgoCD | Running on AKS |
 
@@ -363,20 +363,7 @@ A local proof of concept for post-production incident handling: alert, correlate
 **[View repository →](https://github.com/aniket-devop/Azure-Landing-Zone-Post-Production-Automation-)**
 
 </td>
-<td width="50%" valign="top">
-
-**🔄 GitOps with Argo CD Image Updater**<br/>
-<sub>GitHub Actions · GHCR · Argo CD Image Updater · Kustomize</sub>
-
-<a href="https://github.com/aniket-devop/gitops-argocd-image-updater-demo">
-<img src="https://raw.githubusercontent.com/aniket-devop/gitops-argocd-image-updater-demo/main/assets/architecture-diagram.png" alt="Argo CD Image Updater architecture" width="100%"/>
-</a>
-
-Push to deploy with no manual `kubectl apply`: GitHub Actions builds the image to GHCR, Image Updater commits the new tag to a GitOps repo, and Argo CD syncs the cluster.
-
-**[App repo →](https://github.com/aniket-devop/gitops-argocd-image-updater-demo)** &nbsp;·&nbsp; **[Manifests →](https://github.com/aniket-devop/gitops-argocd-image-updater-demo-manifests)**
-
-</td>
+<td width="50%"></td>
 </tr>
 </table>
 
